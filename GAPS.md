@@ -6,7 +6,7 @@ The 119th Congress sat from 2025-01-03 to 2027-01-02.
 
 | Edition | Branch | Issue days | Documents | First | Last |
 |---|---|---|---|---|---|
-| Daily edition (CREC) | `daily` | 392 | 57,614 | 2025-01-03 | 2026-11-24 |
+| Daily edition (CREC) | `daily` | 393 | 57,643 | 2025-01-03 | 2026-11-27 |
 | Bound edition (CRECB) | `bound` | 0 | 0 | — | — |
 
 Every figure above is read back out of the branch itself, not counted by
