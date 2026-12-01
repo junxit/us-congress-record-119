@@ -1,0 +1,20 @@
+---
+granule: CREC-2026-12-01-pt1-PgH6474-9
+date: 2026-12-01
+edition: CREC
+section: HOUSE
+page: H6474
+citation: 172 Cong. Rec. H6474
+---
+
+# Constitutional Authority Statement for H.R. 11178
+
+**Measures:** H.R. 11178
+
+```
+           By Mr. KELLY of Pennsylvania:
+       H.R. 11178.
+       Congress has the power to enact this legislation pursuant 
+     to the following:
+       Article I, Section 8, clause 1 (Taxing and Spending Clause)
+```
