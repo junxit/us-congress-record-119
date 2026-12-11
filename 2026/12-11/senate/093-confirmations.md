@@ -1,0 +1,25 @@
+---
+granule: CREC-2026-12-11-pt1-PgS6481-5
+date: 2026-12-11
+edition: CREC
+section: SENATE
+page: S6481
+citation: 172 Cong. Rec. S6481
+---
+
+# CONFIRMATIONS
+
+```
+                             CONFIRMATIONS
+
+  Executive Nominations Confirmed by the Senate December 11, 2026:
+
+
+                           IN THE COAST GUARD
+
+       COAST GUARD NOMINATIONS BEGINNING WITH BENJAMIN S. AARONSON 
+     AND ENDING WITH NICHOLAS P. ZIESER, WHICH NOMINATIONS WERE 
+     RECEIVED BY THE SENATE AND APPEARED IN THE CONGRESSIONAL 
+     RECORD ON NOVEMBER 9, 2026 (MINUS 10 NOMINEES BEGINNING WITH 
+     NICOLE E. CORBETT).
+```
