@@ -1,0 +1,60 @@
+---
+granule: CREC-2026-12-17-pt1-PgS6699-2
+date: 2026-12-17
+edition: CREC
+section: SENATE
+page: S6699
+citation: 172 Cong. Rec. S6699
+---
+
+# NOMINATIONS
+
+```
+                              NOMINATIONS
+
+  Executive nominations received by the Senate:
+
+
+                            IN THE AIR FORCE
+
+       THE FOLLOWING NAMED AIR NATIONAL GUARD OF THE UNITED STATES 
+     OFFICER FOR APPOINTMENT TO THE GRADE INDICATED IN THE RESERVE 
+     OF THE AIR FORCE UNDER TITLE 10, U.S.C., SECTIONS 12203 AND 
+     12212:
+
+                             To be colonel
+
+DAVID M. HELLEKSON, JR.
+
+
+                              IN THE ARMY
+
+       THE FOLLOWING NAMED OFFICER FOR APPOINTMENT TO THE GRADE 
+     INDICATED IN THE UNITED STATES ARMY MEDICAL CORPS UNDER TITLE 
+     10, U.S.C., SECTIONS 624 AND 7064:
+
+                              To be major
+
+PATRICIA A. VU
+       THE FOLLOWING NAMED OFFICER FOR APPOINTMENT TO THE GRADE 
+     INDICATED IN THE UNITED STATES ARMY MEDICAL CORPS UNDER TITLE 
+     10, U.S.C., SECTIONS 624 AND 7064:
+
+                             To be colonel
+
+KEVAN M. SPENCER
+       THE FOLLOWING NAMED OFFICER FOR APPOINTMENT TO THE GRADE 
+     INDICATED IN THE UNITED STATES ARMY UNDER TITLE 10, U.S.C., 
+     SECTION 624:
+
+                        To be lieutenant colonel
+
+MICHAEL S. SIDMAN
+       THE FOLLOWING NAMED OFFICER FOR APPOINTMENT TO THE GRADE 
+     INDICATED IN THE UNITED STATES ARMY UNDER TITLE 10, U.S.C., 
+     SECTION 624:
+
+                        To be lieutenant colonel
+
+STEVEN M. MODUGNO
+```
