@@ -1,0 +1,30 @@
+---
+granule: CREC-2026-12-19-pt1-PgS6858
+date: 2026-12-19
+edition: CREC
+section: SENATE
+page: S6858
+citation: 172 Cong. Rec. S6858
+---
+
+# DISAPPROVALS
+
+```
+                              DISAPPROVALS
+
+  Executive nominations disapproved by the Senate December 19, 2026:
+
+
+                          DEPARTMENT OF STATE
+
+       NATHANIEL MORRIS, OF KENTUCKY, TO BE AMBASSADOR 
+     EXTRAORDINARY AND PLENIPOTENTIARY OF THE UNITED STATES OF 
+     AMERICA TO THE REPUBLIC OF COLOMBIA.
+
+
+                        FEDERAL TRADE COMMISSION
+
+       CHRISTOPHER MUFARRIGE, OF TEXAS, TO BE A FEDERAL TRADE 
+     COMMISSIONER FOR THE TERM OF SEVEN YEARS FROM SEPTEMBER 26, 
+     2026.
+```
